@@ -121,6 +121,13 @@
                   <annotationType>com.fasterxml.jackson.annotation.JsonPropertyOrder</annotationType>
                   <justification>JSON Serialization order is not relevant in API.</justification>
                 </item>
+                <item>
+                  <ignore>true</ignore>
+                  <code>java.annotation.added</code>
+                  <new>method java.util.List&lt;java.lang.Double&gt; edu.hm.hafner.echarts.line.LineSeries::getData()</new>
+                  <annotationType>tools.jackson.databind.annotation.JsonSerialize</annotationType>
+                  <justification>Only affects the JSON representation of missing values.</justification>
+                </item>
               </differences>
             </revapi.differences>
           </analysisConfiguration>
