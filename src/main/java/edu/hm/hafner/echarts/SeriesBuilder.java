@@ -25,8 +25,9 @@ import java.util.stream.Stream;
  *
  * @param <T> type of the result
  * @author Ullrich Hafner
+ * @deprecated use {@link edu.hm.hafner.echarts.line.SeriesBuilder} instead, which uses double values
  */
-// FIXME: can we change the signature to double?
+@Deprecated(since = "6.5.0")
 public abstract class SeriesBuilder<T> {
     private final ResultTime resultTime;
 
