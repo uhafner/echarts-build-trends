@@ -6,13 +6,13 @@
   <parent>
     <groupId>edu.hm.hafner</groupId>
     <artifactId>codingstyle-pom</artifactId>
-    <version>7.7.0</version>
+    <version>7.12.0</version>
     <relativePath />
   </parent>
 
   <groupId>edu.hm.hafner</groupId>
   <artifactId>echarts-build-trends</artifactId>
-  <version>6.3.0-SNAPSHOT</version>
+  <version>6.5.0-SNAPSHOT</version>
 
   <packaging>jar</packaging>
 
@@ -49,7 +49,7 @@
     <module.name>${project.groupId}.echarts.build.trends</module.name>
 
     <!-- Project Dependencies Configuration -->
-    <jackson-databind.version>3.3.0</jackson-databind.version>
+    <jackson-databind.version>3.3.1</jackson-databind.version>
     <json-unit-assertj.version>6.4.1</json-unit-assertj.version>
 
   </properties>
@@ -120,6 +120,13 @@
                   <code>java.annotation.attributeValueChanged</code>
                   <annotationType>com.fasterxml.jackson.annotation.JsonPropertyOrder</annotationType>
                   <justification>JSON Serialization order is not relevant in API.</justification>
+                </item>
+                <item>
+                  <ignore>true</ignore>
+                  <code>java.annotation.added</code>
+                  <new>method java.util.List&lt;java.lang.Double&gt; edu.hm.hafner.echarts.line.LineSeries::getData()</new>
+                  <annotationType>tools.jackson.databind.annotation.JsonSerialize</annotationType>
+                  <justification>Only affects the JSON representation of missing values.</justification>
                 </item>
               </differences>
             </revapi.differences>

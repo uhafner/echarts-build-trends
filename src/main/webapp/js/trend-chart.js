@@ -54,7 +54,7 @@ function renderTrendChart(chartDivId, model, urlName) {
             params[i].marker +
             params[i].seriesName +
             " : " +
-            params[i].value;
+            (params[i].value === null ? "-" : params[i].value);
         }
         text += "<br />";
         return '<div style="text-align:left">' + text + "</div>";
